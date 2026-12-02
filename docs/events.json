@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:53:56.260273+04:00",
+ "generated_at": "2026-12-02T05:27:37.222001+04:00",
  "timezone": "Indian/Reunion",
  "calendars": [
   {
@@ -20,17 +20,6 @@
   }
  ],
  "events": [
-  {
-   "id": "20261101_jo690daa4k04m1bpaqav7s2tjs@google.com|2026-11-01",
-   "title": "La Toussaint",
-   "start": "2026-11-01",
-   "end": "2026-11-02",
-   "allDay": true,
-   "location": "",
-   "description": "Jour férié",
-   "calendar": "Fériés",
-   "color": "#facc15"
-  },
   {
    "id": "20261111_lkvn5a3nhum46244rv4gdnqq3o@google.com|2026-11-11",
    "title": "L'Armistice",
@@ -208,46 +197,13 @@
    "color": "#a78bfa"
   },
   {
-   "id": "ADE60323032362d323032372d32333038362d302d30|2026-12-01T08:30:00+04:00",
-   "title": "4A INFO-CM-ANALYSE DE DONNEES POUR L'IOT",
-   "start": "2026-12-01T08:30:00+04:00",
-   "end": "2026-12-01T10:30:00+04:00",
-   "allDay": false,
-   "location": "A100 - Info / Réseaux",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
-   "calendar": "Cours",
-   "color": "#f472b6"
-  },
-  {
-   "id": "ADE60323032362d323032372d32333038372d302d30|2026-12-01T10:30:00+04:00",
-   "title": "4A INFO-TD-ANALYSE DE DONNEES POUR L'IOT",
-   "start": "2026-12-01T10:30:00+04:00",
-   "end": "2026-12-01T12:30:00+04:00",
-   "allDay": false,
-   "location": "A100 - Info / Réseaux",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
-   "calendar": "Cours",
-   "color": "#f472b6"
-  },
-  {
-   "id": "ADE60323032362d323032372d32303033352d32302d30|2026-12-01T13:30:00+04:00",
-   "title": "PROJET",
-   "start": "2026-12-01T13:30:00+04:00",
-   "end": "2026-12-01T15:30:00+04:00",
-   "allDay": false,
-   "location": "",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :01/12/2026 09:53)",
-   "calendar": "Cours",
-   "color": "#f472b6"
-  },
-  {
    "id": "ADE60323032362d323032372d32333038352d342d30|2026-12-02T08:30:00+04:00",
    "title": "4A AGRO-TP-CONCOURS D'INNOVATION",
    "start": "2026-12-02T08:30:00+04:00",
    "end": "2026-12-02T12:30:00+04:00",
    "allDay": false,
    "location": "A300 - ESI ' DE",
-   "description": "CYCLE INGENIEUR AGROALIMENTAIRE (2EME ANNEE)\nCYCLE INGENIEUR BATIMENT-ENERGIE (2EME ANNEE)\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nVATIER MARGUERITE\nADDI KHALID\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR AGROALIMENTAIRE (2EME ANNEE)\nCYCLE INGENIEUR BATIMENT-ENERGIE (2EME ANNEE)\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nVATIER MARGUERITE\nADDI KHALID\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -258,7 +214,7 @@
    "end": "2026-12-02T15:30:00+04:00",
    "allDay": false,
    "location": "A103 - Salle info commune",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -269,7 +225,7 @@
    "end": "2026-12-03T10:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nTOURNOUX PIERRE UGO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -280,18 +236,7 @@
    "end": "2026-12-03T12:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
-   "calendar": "Cours",
-   "color": "#f472b6"
-  },
-  {
-   "id": "ADE60323032362d323032372d31313132342d302d34|2026-12-04T08:30:00+04:00",
-   "title": "4A INFO-TP2-CYBERSECURITE:METHODOLOGIES DE SECURITE OFFENSIVE",
-   "start": "2026-12-04T08:30:00+04:00",
-   "end": "2026-12-04T10:30:00+04:00",
-   "allDay": false,
-   "location": "A103 - Salle info commune",
-   "description": "Informatique 4A Groupe 2\nRAZAFINDRALAMBO TAHIRY\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nTOURNOUX PIERRE UGO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -302,7 +247,18 @@
    "end": "2026-12-04T10:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "Informatique 4A Groupe 1\nMOTAIS DE NARBONNE BERENICE\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nMOTAIS DE NARBONNE BERENICE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d31313132342d302d34|2026-12-04T08:30:00+04:00",
+   "title": "4A INFO-TP2-CYBERSECURITE:METHODOLOGIES DE SECURITE OFFENSIVE",
+   "start": "2026-12-04T08:30:00+04:00",
+   "end": "2026-12-04T10:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "Informatique 4A Groupe 2\nRAZAFINDRALAMBO TAHIRY\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -313,7 +269,7 @@
    "end": "2026-12-04T12:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "Informatique 4A Groupe 1\nRAZAFINDRALAMBO TAHIRY\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nRAZAFINDRALAMBO TAHIRY\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -324,7 +280,7 @@
    "end": "2026-12-04T12:30:00+04:00",
    "allDay": false,
    "location": "A103 - Salle info commune",
-   "description": "Informatique 4A Groupe 2\nMOTAIS DE NARBONNE BERENICE\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 2\nMOTAIS DE NARBONNE BERENICE\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -335,7 +291,7 @@
    "end": "2026-12-04T15:30:00+04:00",
    "allDay": false,
    "location": "A103 - Salle info commune",
-   "description": "Informatique 4A Groupe 1\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -346,7 +302,7 @@
    "end": "2026-12-04T17:30:00+04:00",
    "allDay": false,
    "location": "A103 - Salle info commune",
-   "description": "Informatique 4A Groupe 2\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 2\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -357,7 +313,7 @@
    "end": "2026-12-08T10:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "Informatique 4A Groupe 1\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nTOURNOUX PIERRE UGO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -368,18 +324,7 @@
    "end": "2026-12-08T10:30:00+04:00",
    "allDay": false,
    "location": "A313 - Salle projet",
-   "description": "Informatique 4A Groupe 2\nLEPETIT MALTHILDE\n(Exported :01/12/2026 09:53)",
-   "calendar": "Cours",
-   "color": "#f472b6"
-  },
-  {
-   "id": "ADE60323032362d323032372d33353334342d302d30|2026-12-08T10:30:00+04:00",
-   "title": "4A INFO-TP2-ANALYSE DE DONNEES POUR L'IOT",
-   "start": "2026-12-08T10:30:00+04:00",
-   "end": "2026-12-08T12:30:00+04:00",
-   "allDay": false,
-   "location": "",
-   "description": "Informatique 4A Groupe 2\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 2\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -390,7 +335,18 @@
    "end": "2026-12-08T12:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "Informatique 4A Groupe 1\nLEPETIT MALTHILDE\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d33353334342d302d30|2026-12-08T10:30:00+04:00",
+   "title": "4A INFO-TP2-ANALYSE DE DONNEES POUR L'IOT",
+   "start": "2026-12-08T10:30:00+04:00",
+   "end": "2026-12-08T12:30:00+04:00",
+   "allDay": false,
+   "location": "",
+   "description": "Informatique 4A Groupe 2\nTOURNOUX PIERRE UGO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -401,7 +357,7 @@
    "end": "2026-12-08T15:30:00+04:00",
    "allDay": false,
    "location": "A103 - Salle info commune",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nGROUFFAUD JOEL\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nGROUFFAUD JOEL\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -412,7 +368,7 @@
    "end": "2026-12-09T12:30:00+04:00",
    "allDay": false,
    "location": "A300 - ESI ' DE",
-   "description": "CYCLE INGENIEUR AGROALIMENTAIRE (2EME ANNEE)\nCYCLE INGENIEUR BATIMENT-ENERGIE (2EME ANNEE)\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nVATIER MARGUERITE\nADDI KHALID\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR AGROALIMENTAIRE (2EME ANNEE)\nCYCLE INGENIEUR BATIMENT-ENERGIE (2EME ANNEE)\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nVATIER MARGUERITE\nADDI KHALID\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -423,7 +379,7 @@
    "end": "2026-12-10T10:30:00+04:00",
    "allDay": false,
    "location": "A103 - Salle info commune",
-   "description": "Informatique 4A Groupe 2\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 2\nTOURNOUX PIERRE UGO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -434,18 +390,7 @@
    "end": "2026-12-10T12:30:00+04:00",
    "allDay": false,
    "location": "A103 - Salle info commune",
-   "description": "Informatique 4A Groupe 1\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
-   "calendar": "Cours",
-   "color": "#f472b6"
-  },
-  {
-   "id": "ADE60323032362d323032372d31313132342d302d33|2026-12-11T08:30:00+04:00",
-   "title": "4A INFO-TP2-CYBERSECURITE:METHODOLOGIES DE SECURITE OFFENSIVE",
-   "start": "2026-12-11T08:30:00+04:00",
-   "end": "2026-12-11T10:30:00+04:00",
-   "allDay": false,
-   "location": "A100 - Info / Réseaux",
-   "description": "Informatique 4A Groupe 2\nRAZAFINDRALAMBO TAHIRY\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nTOURNOUX PIERRE UGO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -456,7 +401,18 @@
    "end": "2026-12-11T10:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "Informatique 4A Groupe 1\nMOTAIS DE NARBONNE BERENICE\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nMOTAIS DE NARBONNE BERENICE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d31313132342d302d33|2026-12-11T08:30:00+04:00",
+   "title": "4A INFO-TP2-CYBERSECURITE:METHODOLOGIES DE SECURITE OFFENSIVE",
+   "start": "2026-12-11T08:30:00+04:00",
+   "end": "2026-12-11T10:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "Informatique 4A Groupe 2\nRAZAFINDRALAMBO TAHIRY\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -467,7 +423,7 @@
    "end": "2026-12-11T12:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "Informatique 4A Groupe 2\nMOTAIS DE NARBONNE BERENICE\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 2\nMOTAIS DE NARBONNE BERENICE\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -478,7 +434,7 @@
    "end": "2026-12-11T12:30:00+04:00",
    "allDay": false,
    "location": "A100 - Info / Réseaux",
-   "description": "Informatique 4A Groupe 1\nRAZAFINDRALAMBO TAHIRY\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nRAZAFINDRALAMBO TAHIRY\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -489,7 +445,7 @@
    "end": "2026-12-11T15:30:00+04:00",
    "allDay": false,
    "location": "A100 - Info / Réseaux",
-   "description": "Informatique 4A Groupe 1\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -500,7 +456,7 @@
    "end": "2026-12-11T17:30:00+04:00",
    "allDay": false,
    "location": "A100 - Info / Réseaux",
-   "description": "Informatique 4A Groupe 2\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 2\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -511,7 +467,7 @@
    "end": "2026-12-12T12:30:00+04:00",
    "allDay": false,
    "location": "A100 - Info / Réseaux",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -522,7 +478,7 @@
    "end": "2026-12-14T18:00:00+04:00",
    "allDay": false,
    "location": "",
-   "description": "Informatique 4A Groupe 1\nInformatique 4A Groupe 2\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nInformatique 4A Groupe 2\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -533,7 +489,7 @@
    "end": "2026-12-15T10:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "Informatique 4A Groupe 1\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nTOURNOUX PIERRE UGO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -544,7 +500,7 @@
    "end": "2026-12-15T12:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "Informatique 4A Groupe 2\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 2\nTOURNOUX PIERRE UGO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -555,7 +511,7 @@
    "end": "2026-12-16T10:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "Informatique 4A Groupe 1\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nTOURNOUX PIERRE UGO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -566,7 +522,7 @@
    "end": "2026-12-16T12:30:00+04:00",
    "allDay": false,
    "location": "A200 - Amphi Jean-Claude Galichet",
-   "description": "CYCLE INGENIEUR AGROALIMENTAIRE (2EME ANNEE)\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCYCLE INGENIEUR BATIMENT-ENERGIE (2EME ANNEE)\nDOUBLET FABRICE\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR AGROALIMENTAIRE (2EME ANNEE)\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCYCLE INGENIEUR BATIMENT-ENERGIE (2EME ANNEE)\nDOUBLET FABRICE\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -577,7 +533,7 @@
    "end": "2026-12-17T10:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "Informatique 4A Groupe 2\nTOURNOUX PIERRE UGO\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 2\nTOURNOUX PIERRE UGO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -588,7 +544,7 @@
    "end": "2026-12-17T15:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nHARIVELO FANILO\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nHARIVELO FANILO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -599,7 +555,7 @@
    "end": "2026-12-17T16:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nHARIVELO FANILO\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nHARIVELO FANILO\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -610,7 +566,7 @@
    "end": "2026-12-18T15:30:00+04:00",
    "allDay": false,
    "location": "A103 - Salle info commune",
-   "description": "Informatique 4A Groupe 2\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 2\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -621,7 +577,7 @@
    "end": "2026-12-18T15:30:00+04:00",
    "allDay": false,
    "location": "A100 - Info / Réseaux",
-   "description": "Informatique 4A Groupe 1\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -632,7 +588,7 @@
    "end": "2026-12-18T17:30:00+04:00",
    "allDay": false,
    "location": "A103 - Salle info commune",
-   "description": "Informatique 4A Groupe 1\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 1\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -643,7 +599,7 @@
    "end": "2026-12-18T17:30:00+04:00",
    "allDay": false,
    "location": "A100 - Info / Réseaux",
-   "description": "Informatique 4A Groupe 2\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "Informatique 4A Groupe 2\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -681,13 +637,35 @@
    "color": "#facc15"
   },
   {
+   "id": "ADE60323032362d323032372d32303239332d302d30|2027-01-18T08:30:00+04:00",
+   "title": "4A INFO-CM-APPRENTISSAGE PROFOND",
+   "start": "2027-01-18T08:30:00+04:00",
+   "end": "2027-01-18T10:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134382d302d30|2027-01-18T10:30:00+04:00",
+   "title": "4A INFO-TD-APPRENTISSAGE PROFOND",
+   "start": "2027-01-18T10:30:00+04:00",
+   "end": "2027-01-18T12:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
    "id": "ADE60323032362d323032372d32333132392d302d30|2027-01-18T13:30:00+04:00",
    "title": "4A INFO-CM-PROGRAMMATION SERVEUR",
    "start": "2027-01-18T13:30:00+04:00",
    "end": "2027-01-18T15:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -698,7 +676,7 @@
    "end": "2027-01-18T17:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -709,7 +687,7 @@
    "end": "2027-01-19T15:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -720,7 +698,7 @@
    "end": "2027-01-19T17:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -731,7 +709,7 @@
    "end": "2027-01-20T15:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -742,7 +720,18 @@
    "end": "2027-01-20T17:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32303239332d302d31|2027-01-22T10:30:00+04:00",
+   "title": "4A INFO-CM-APPRENTISSAGE PROFOND",
+   "start": "2027-01-22T10:30:00+04:00",
+   "end": "2027-01-22T12:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -753,7 +742,7 @@
    "end": "2027-01-22T15:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -764,7 +753,73 @@
    "end": "2027-01-22T17:30:00+04:00",
    "allDay": false,
    "location": "A101 - Info / Multimédia",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d31393836352d302d30|2027-01-25T08:30:00+04:00",
+   "title": "4A INFO-CM-GESTION DE QUALITE ET ECOCONCEPTION DE LOGICIELS",
+   "start": "2027-01-25T08:30:00+04:00",
+   "end": "2027-01-25T10:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCOURDIER REMY\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333132362d302d30|2027-01-25T10:30:00+04:00",
+   "title": "4A INFO-TD-GESTION DE QUALITE ET ECOCONCEPTION DE LOGICIELS",
+   "start": "2027-01-25T10:30:00+04:00",
+   "end": "2027-01-25T12:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCOURDIER REMY\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333132362d302d31|2027-01-25T13:30:00+04:00",
+   "title": "4A INFO-TD-GESTION DE QUALITE ET ECOCONCEPTION DE LOGICIELS",
+   "start": "2027-01-25T13:30:00+04:00",
+   "end": "2027-01-25T15:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCOURDIER REMY\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333132372d302d32|2027-01-25T15:30:00+04:00",
+   "title": "4A INFO-TP-GESTION DE QUALITE ET ECOCONCEPTION DE LOGICIELS",
+   "start": "2027-01-25T15:30:00+04:00",
+   "end": "2027-01-25T17:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCOURDIER REMY\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134382d302d31|2027-01-26T08:30:00+04:00",
+   "title": "4A INFO-TD-APPRENTISSAGE PROFOND",
+   "start": "2027-01-26T08:30:00+04:00",
+   "end": "2027-01-26T10:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333133392d302d30|2027-01-26T10:30:00+04:00",
+   "title": "4A INFO- CM-CYBERSECURITE",
+   "start": "2027-01-26T10:30:00+04:00",
+   "end": "2027-01-26T12:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -775,7 +830,205 @@
    "end": "2027-01-26T15:30:00+04:00",
    "allDay": false,
    "location": "A100 - Info / Réseaux",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nPAYET DENIS\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134382d302d32|2027-01-29T08:30:00+04:00",
+   "title": "4A INFO-TD-APPRENTISSAGE PROFOND",
+   "start": "2027-01-29T08:30:00+04:00",
+   "end": "2027-01-29T10:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134382d302d38|2027-01-29T10:30:00+04:00",
+   "title": "4A INFO-TD-APPRENTISSAGE PROFOND",
+   "start": "2027-01-29T10:30:00+04:00",
+   "end": "2027-01-29T12:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134382d302d36|2027-02-01T08:30:00+04:00",
+   "title": "4A INFO-TD-APPRENTISSAGE PROFOND",
+   "start": "2027-02-01T08:30:00+04:00",
+   "end": "2027-02-01T10:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134382d302d37|2027-02-01T10:30:00+04:00",
+   "title": "4A INFO-TD-APPRENTISSAGE PROFOND",
+   "start": "2027-02-01T10:30:00+04:00",
+   "end": "2027-02-01T12:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d31393836352d302d31|2027-02-01T13:30:00+04:00",
+   "title": "4A INFO-CM-GESTION DE QUALITE ET ECOCONCEPTION DE LOGICIELS",
+   "start": "2027-02-01T13:30:00+04:00",
+   "end": "2027-02-01T15:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCOURDIER REMY\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134382d302d34|2027-02-05T08:30:00+04:00",
+   "title": "4A INFO-TD-APPRENTISSAGE PROFOND",
+   "start": "2027-02-05T08:30:00+04:00",
+   "end": "2027-02-05T10:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134382d302d33|2027-02-05T10:30:00+04:00",
+   "title": "4A INFO-TD-APPRENTISSAGE PROFOND",
+   "start": "2027-02-05T10:30:00+04:00",
+   "end": "2027-02-05T12:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333132362d302d32|2027-02-08T08:30:00+04:00",
+   "title": "4A INFO-TD-GESTION DE QUALITE ET ECOCONCEPTION DE LOGICIELS",
+   "start": "2027-02-08T08:30:00+04:00",
+   "end": "2027-02-08T10:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCOURDIER REMY\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333132362d302d33|2027-02-08T10:30:00+04:00",
+   "title": "4A INFO-TD-GESTION DE QUALITE ET ECOCONCEPTION DE LOGICIELS",
+   "start": "2027-02-08T10:30:00+04:00",
+   "end": "2027-02-08T12:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCOURDIER REMY\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333132372d302d30|2027-02-08T13:30:00+04:00",
+   "title": "4A INFO-TP-GESTION DE QUALITE ET ECOCONCEPTION DE LOGICIELS",
+   "start": "2027-02-08T13:30:00+04:00",
+   "end": "2027-02-08T15:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCOURDIER REMY\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333132372d302d31|2027-02-08T15:30:00+04:00",
+   "title": "4A INFO-TP-GESTION DE QUALITE ET ECOCONCEPTION DE LOGICIELS",
+   "start": "2027-02-08T15:30:00+04:00",
+   "end": "2027-02-08T17:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCOURDIER REMY\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134382d302d35|2027-02-09T08:30:00+04:00",
+   "title": "4A INFO-TD-APPRENTISSAGE PROFOND",
+   "start": "2027-02-09T08:30:00+04:00",
+   "end": "2027-02-09T10:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333135312d302d30|2027-02-09T10:30:00+04:00",
+   "title": "4A INFO-CM-ANALYSE DE DONNEES",
+   "start": "2027-02-09T10:30:00+04:00",
+   "end": "2027-02-09T12:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333135312d302d31|2027-02-12T08:30:00+04:00",
+   "title": "4A INFO-CM-ANALYSE DE DONNEES",
+   "start": "2027-02-12T08:30:00+04:00",
+   "end": "2027-02-12T10:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134392d302d32|2027-02-15T08:30:00+04:00",
+   "title": "4A INFO-TD-ANALYSE DE DONNEES",
+   "start": "2027-02-15T08:30:00+04:00",
+   "end": "2027-02-15T10:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134392d302d37|2027-02-16T08:30:00+04:00",
+   "title": "4A INFO-TD-ANALYSE DE DONNEES",
+   "start": "2027-02-16T08:30:00+04:00",
+   "end": "2027-02-16T10:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134392d302d30|2027-02-17T10:30:00+04:00",
+   "title": "4A INFO-TD-ANALYSE DE DONNEES",
+   "start": "2027-02-17T10:30:00+04:00",
+   "end": "2027-02-17T12:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d31383435332d302d30|2027-02-19T08:30:00+04:00",
+   "title": "4A INFO-TD-MANAGEMENT ET MARKETING ET ENTREPRENARIAT",
+   "start": "2027-02-19T08:30:00+04:00",
+   "end": "2027-02-19T12:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "Richard TOURET - Communication\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -786,7 +1039,117 @@
    "end": "2027-02-20T12:00:00+04:00",
    "allDay": false,
    "location": "A200 - Amphi Jean-Claude Galichet,A106 - Multimédia / Langues",
-   "description": "CYCLE INGENIEUR AGROALIMENTAIRE (2EME ANNEE)\nCYCLE INGENIEUR BATIMENT-ENERGIE (2EME ANNEE)\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCYCLE INGENIEUR BATIMENT-ENERGIE (3EME ANNEE)\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR AGROALIMENTAIRE (2EME ANNEE)\nCYCLE INGENIEUR BATIMENT-ENERGIE (2EME ANNEE)\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nCYCLE INGENIEUR BATIMENT-ENERGIE (3EME ANNEE)\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d31383435342d302d30|2027-02-22T08:30:00+04:00",
+   "title": "4A INFO-CM-MANAGEMENT ET MARKETING ET ENTREPRENARIAT",
+   "start": "2027-02-22T08:30:00+04:00",
+   "end": "2027-02-22T10:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "Richard TOURET - Finance\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d31383435332d322d30|2027-02-22T10:30:00+04:00",
+   "title": "4A INFO-TD-MANAGEMENT ET MARKETING ET ENTREPRENARIAT",
+   "start": "2027-02-22T10:30:00+04:00",
+   "end": "2027-02-22T11:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "Richard TOURET - Finance\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134392d302d31|2027-02-22T13:30:00+04:00",
+   "title": "4A INFO-TD-ANALYSE DE DONNEES",
+   "start": "2027-02-22T13:30:00+04:00",
+   "end": "2027-02-22T15:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d31383435332d312d30|2027-02-23T08:30:00+04:00",
+   "title": "4A INFO-TD-MANAGEMENT ET MARKETING ET ENTREPRENARIAT",
+   "start": "2027-02-23T08:30:00+04:00",
+   "end": "2027-02-23T11:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "Richard TOURET - Finance\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134392d302d36|2027-02-23T13:30:00+04:00",
+   "title": "4A INFO-TD-ANALYSE DE DONNEES",
+   "start": "2027-02-23T13:30:00+04:00",
+   "end": "2027-02-23T15:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134392d302d34|2027-02-26T08:30:00+04:00",
+   "title": "4A INFO-TD-ANALYSE DE DONNEES",
+   "start": "2027-02-26T08:30:00+04:00",
+   "end": "2027-02-26T10:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134392d302d33|2027-02-26T10:30:00+04:00",
+   "title": "4A INFO-TD-ANALYSE DE DONNEES",
+   "start": "2027-02-26T10:30:00+04:00",
+   "end": "2027-02-26T12:30:00+04:00",
+   "allDay": false,
+   "location": "A103 - Salle info commune",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d32333134392d302d35|2027-03-01T10:30:00+04:00",
+   "title": "4A INFO-TD-ANALYSE DE DONNEES",
+   "start": "2027-03-01T10:30:00+04:00",
+   "end": "2027-03-01T12:30:00+04:00",
+   "allDay": false,
+   "location": "A100 - Info / Réseaux",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\nLEPETIT MALTHILDE\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d31383435392d302d30|2027-03-02T10:30:00+04:00",
+   "title": "4A INFO-CM-MANAGEMENT ET MARKETING ET ENTREPRENARIAT",
+   "start": "2027-03-02T10:30:00+04:00",
+   "end": "2027-03-02T12:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "Audrey ALBUFFY - Escape Game\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
+   "id": "ADE60323032362d323032372d31383534382d302d30|2027-03-11T08:30:00+04:00",
+   "title": "BSIDES 2027",
+   "start": "2027-03-11T08:30:00+04:00",
+   "end": "2027-03-11T17:30:00+04:00",
+   "allDay": false,
+   "location": "",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
   },
@@ -802,15 +1165,37 @@
    "color": "#facc15"
   },
   {
+   "id": "ADE60323032362d323032372d32333132332d302d30|2027-03-30T08:30:00+04:00",
+   "title": "4A INFO-CM-MANAGEMENT ET MARKETING ET ENTREPRENARIAT",
+   "start": "2027-03-30T08:30:00+04:00",
+   "end": "2027-03-30T12:30:00+04:00",
+   "allDay": false,
+   "location": "A101 - Info / Multimédia",
+   "description": "Hackathon\nCYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :02/12/2026 05:27)",
+   "calendar": "Cours",
+   "color": "#f472b6"
+  },
+  {
    "id": "ADE60323032362d323032372d32333037302d312d30|2027-04-13T06:00:00+04:00",
    "title": "Banalisé",
    "start": "2027-04-13T06:00:00+04:00",
    "end": "2027-04-13T15:00:00+04:00",
    "allDay": false,
    "location": "",
-   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :01/12/2026 09:53)",
+   "description": "CYCLE INGENIEUR INFORMATIQUE (2EME ANNEE)\n(Exported :02/12/2026 05:27)",
    "calendar": "Cours",
    "color": "#f472b6"
+  },
+  {
+   "id": "20270501_qog3oici90q6ug8fb46nvtobn4@google.com|2027-05-01",
+   "title": "Fête du Travail",
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "allDay": true,
+   "location": "",
+   "description": "Jour férié",
+   "calendar": "Fériés",
+   "color": "#facc15"
   }
  ]
 }
