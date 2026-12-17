@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:40:58.545010+04:00",
+ "generated_at": "2026-12-17T04:45:22.190652+04:00",
  "timezone": "Indian/Reunion",
  "calendars": [
   {
@@ -20,28 +20,6 @@
   }
  ],
  "events": [
-  {
-   "id": "anime|406e6618-c87d-8112-89ce-e3bd8253997c|2026-11-16T18:03:00+04:00",
-   "title": "Aoashi 2nd Season — ép. 7",
-   "start": "2026-11-16T18:03:00+04:00",
-   "end": "2026-11-16T18:27:00+04:00",
-   "allDay": false,
-   "location": "",
-   "description": "Épisode(s) marqué(s) comme vu(s) dans Notion",
-   "calendar": "Animes",
-   "color": "#a78bfa"
-  },
-  {
-   "id": "anime|406e6618-c87d-810d-8a20-f8db302c3ab9|2026-11-16T18:03:00+04:00",
-   "title": "Ao no Hako Season 2 — ép. 6",
-   "start": "2026-11-16T18:03:00+04:00",
-   "end": "2026-11-16T18:27:00+04:00",
-   "allDay": false,
-   "location": "",
-   "description": "Épisode(s) marqué(s) comme vu(s) dans Notion",
-   "calendar": "Animes",
-   "color": "#a78bfa"
-  },
   {
    "id": "20261220_1gs5hol1ej7b314q02kubu9jd8@google.com|2026-12-20",
    "title": "Abolition de l'esclavage",
