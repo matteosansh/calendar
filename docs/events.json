@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:45:22.190652+04:00",
+ "generated_at": "2026-12-18T02:41:46.161748+04:00",
  "timezone": "Indian/Reunion",
  "calendars": [
   {
@@ -91,6 +91,17 @@
    "title": "Fête de la Victoire 1945",
    "start": "2027-05-08",
    "end": "2027-05-09",
+   "allDay": true,
+   "location": "",
+   "description": "Jour férié",
+   "calendar": "Fériés",
+   "color": "#facc15"
+  },
+  {
+   "id": "20270517_srtstsiq7543ilil4ni98dte2o@google.com|2027-05-17",
+   "title": "Le lundi de Pentecôte",
+   "start": "2027-05-17",
+   "end": "2027-05-18",
    "allDay": true,
    "location": "",
    "description": "Jour férié",
